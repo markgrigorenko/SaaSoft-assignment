@@ -1,0 +1,39 @@
+{
+  "name": "vue-accounts-form",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "format": "prettier \"**/*.{ts,vue,js,css,md,json}\" --write",
+    "format:check": "prettier \"**/*.{ts,vue,js,css,md,json}\" --check",
+    "lint": "eslint --ext .ts,.vue,.js src",
+    "lint:fix": "eslint --ext .ts,.vue,.js src --fix --cache --cache-location node_modules/.cache/eslint"
+  },
+  "dependencies": {
+    "@heroicons/vue": "^2.2.0",
+    "@tailwindcss/vite": "^4.1.4",
+    "@vue-hero-icons/outline": "^1.7.2",
+    "daisyui": "^5.0.27",
+    "pinia": "^2.2.6",
+    "tailwindcss": "^4.1.4",
+    "vue": "^3.5.13",
+    "vue-uuid": "^3.0.0"
+  },
+  "devDependencies": {
+    "@typescript-eslint/parser": "^8.44.1",
+    "@vitejs/plugin-vue": "^5.2.2",
+    "@vue/eslint-config-prettier": "^10.2.0",
+    "autoprefixer": "^10.4.16",
+    "eslint": "^9.24.0",
+    "eslint-config-prettier": "^10.1.1",
+    "eslint-plugin-prettier": "^5.2.6",
+    "eslint-plugin-vue": "^10.0.0",
+    "postcss": "^8.4.32",
+    "prettier": "^3.6.2",
+    "typescript": "^5.9.2",
+    "vite": "^6.3.1"
+  }
+}
